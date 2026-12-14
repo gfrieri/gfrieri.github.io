@@ -1,4 +1,4 @@
-# Giuliano Frieri — CV site
+# Giuliano Frieri
 
 One source of truth, two outputs: the website (EN + ES) and the LaTeX résumé (4 variants).
 
@@ -27,21 +27,13 @@ python build.py --only es --photo  # one résumé variant
 
 Outputs in `dist/cv/`:
 
-| | No photo | Photo |
-|---|---|---|
+|         | No photo             | Photo                      |
+| ------- | -------------------- | -------------------------- |
 | English | `cv-en.pdf` / `.tex` | `cv-en-photo.pdf` / `.tex` |
 | Spanish | `cv-es.pdf` / `.tex` | `cv-es-photo.pdf` / `.tex` |
 
-To send someone the LaTeX source, send the `.tex` (plus `photo.png` for photo variants). The `.tex` is standalone.
-
-## Web settings (per language, in `meta:`)
+## Web settings
 
 - `web_default_pdf` — which variant the "Download" button serves (EN: no photo, ES: photo).
 - `web_bullets` — how many bullets each current job shows on the web (the PDF shows all).
 - `web_toolkit` — the short tool list on the web.
-
-The phone number appears only in the PDF.
-
-## GitHub Pages setup (once)
-
-Repo → Settings → Pages → Source: **GitHub Actions**.
