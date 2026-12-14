@@ -1,0 +1,8 @@
+<section id="education">
+  <h2>{{ labels.education }}</h2>
+  <div class="edu">
+    {% for e in education %}
+    <div><strong>{{ e.short }}</strong><br><span class="muted">{{ e.school }} · {{ e.end|year }}{% if loop.last %} · {{ labels.scholarship }}{% endif %}</span></div>
+    {% endfor %}
+  </div>
+</section>

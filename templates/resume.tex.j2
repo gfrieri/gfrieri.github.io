@@ -1,0 +1,126 @@
+((= Rover Resume (fancy) — templated. Generated from data/resume.<lang>.yaml =))
+%-------------------------
+% Rover Resume - Fancy Template (https://github.com/subidit/rover-resume)
+% GENERATED FILE — edit data/resume.(((lang))).yaml, not this file.
+%-------------------------
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{inter}
+\renewcommand*\familydefault{\sfdefault}
+
+\usepackage{geometry}
+\geometry{a4paper, top=1.6cm, bottom=1.8cm, left=2.2cm, right=2.2cm}
+
+\setcounter{secnumdepth}{0}
+\pdfgentounicode=1
+
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=2pt, left=0pt..1.5em}
+\setlist[description]{itemsep=0pt}
+
+\usepackage[dvipsnames]{xcolor}
+\colorlet{icnclr}{gray}
+
+\usepackage{titlesec}
+\titlespacing{\section}{0pt}{*2.2}{*1}
+\titlespacing{\subsection}{0pt}{*1}{*0}
+\titlespacing{\subsubsection}{0pt}{*0}{*0.4}
+\titleformat{\section}{\color{Sepia}\large\fontseries{black}\selectfont\uppercase}{}{}{\ruleafter}[\global\RemVStrue]
+\titleformat{\subsection}{\large\fontseries{semibold}\selectfont}{}{}{\rvs}
+\titleformat{\subsubsection}{\normalsize\fontseries{medium}\selectfont}{}{}{}
+
+\usepackage{xhfill}
+\newcommand\ruleafter[1]{#1~\xrfill[.5ex]{1pt}[gray]}
+\newif\ifRemVS
+\newcommand{\rvs}{\ifRemVS\vspace{-1.5ex}\fi\global\RemVSfalse}
+
+\usepackage{fontawesome5}
+\usepackage[bookmarks=false]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=Sepia, pdftitle={(((basics.name))) -- (((labels.resume)))}, pdfauthor={(((basics.name)))}}
+
+\usepackage[page]{totalcount}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhf{}
+\cfoot{\color{darkgray}\small (((basics.name|tex))) -- (((labels.page))) \thepage{} (((labels.of))) \totalpages}
+
+((* if photo *))
+\usepackage{graphicx}
+\usepackage[absolute,overlay]{textpos}
+((* endif *))
+
+\begin{document}
+
+((* if photo *))
+\begin{textblock*}{3.2cm}(16.2cm, 1.2cm)
+    \includegraphics[width=3cm]{photo.png}
+\end{textblock*}
+((* endif *))
+
+%== HEADER ==%
+\begin{((( 'flushleft' if photo else 'center' )))}
+    {\fontsize{32}{34}\selectfont\interthin (((basics.name|tex)))}\\[4pt]
+    {\large (((basics.headline|tex))) \,$\cdot$\, (((basics.location|tex)))}\\[8pt]
+    {\color{icnclr}\faEnvelope[regular]} \href{mailto:(((basics.email)))}{(((basics.email)))} $|$
+    {\color{icnclr}\faIcon{mobile-alt}} \href{tel:(((basics.phone|replace(' ', ''))))}{(((basics.phone)))}((* if photo *))\\((* else *)) $|$((* endif *))
+    {\color{icnclr}\faLinkedinIn} \href{(((basics.linkedin)))}{(((basics.linkedin|strip_scheme)))} $|$
+    {\color{icnclr}\faGithub} \href{(((basics.github)))}{(((basics.github|strip_scheme)))}
+\end{((( 'flushleft' if photo else 'center' )))}
+((* if photo *))\vspace{0.6cm}((* endif *))
+
+\noindent (((basics.summary|tex)))
+
+\section{(((labels.experience)))}
+((* for job in experience *))
+\subsection{(((job.company|tex))) \hfill (((job.start|date))) -- (((job.end|date)))}
+\subsubsection{(((job.role|tex))) \hfill (((job.location|tex)))}
+\begin{itemize}
+((* for b in job.bullets *))
+    \item (((b|tex)))
+((* endfor *))
+\end{itemize}
+((* endfor *))
+
+\section{(((labels.skills)))}
+\begin{description}
+((* for s in skills *))
+    \item[(((s.group|tex)))] (((s['items']|join(', ')|tex)))
+((* endfor *))
+    \item[(((labels.languages)))] (((languages_str|tex)))
+((* if interests *))
+    \item[(((labels.interests)))] (((interests|join(', ')|tex)))
+((* endif *))
+\end{description}
+
+\section{(((labels.publications)))}
+((* for p in publications *))
+\subsection{(((p.title|tex)))}
+\subsubsection{\textit{(((p.venue|tex)))} ((((p.publisher|tex)))) $\cdot$ (((p.role|tex))) $\cdot$ \href{(((p.url)))}{(((labels.article)))} \hfill (((p.date|date)))}
+\begin{itemize}
+    \item (((p.summary|tex)))
+\end{itemize}
+((* endfor *))
+
+\section{(((labels.education)))}
+((* for e in education *))
+\subsection{(((e.school|tex))) \hfill (((e.location|tex)))}
+\subsubsection{(((e.degree|tex))) \hfill (((e.start|date))) -- (((e.end|date)))}
+\begin{itemize}
+    \item (((e.status|tex)))((* if e.gpa is defined *)) $\cdot$ GPA (((e.gpa)))((* endif *))
+((* for b in e.bullets *))
+    \item (((b|tex)))
+((* endfor *))
+\end{itemize}
+((* endfor *))
+
+\section{(((labels.certifications)))}
+\begin{description}[labelwidth=2.6em, leftmargin=!]
+((* for c in certifications *))
+    \item[(((c.year)))] (((c.name|tex))), (((c.issuer|tex))).
+((* endfor *))
+\end{description}
+
+\end{document}

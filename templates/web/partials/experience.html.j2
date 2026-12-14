@@ -1,0 +1,43 @@
+{% set featured = experience|selectattr('highlight')|list %}
+{% set earlier = experience|rejectattr('highlight')|list %}
+<section id="experience">
+  <div class="section-head">
+    <h2>{{ labels.experience }}</h2>
+    <span class="mono muted">{{ experience[-1].start|year }} — {{ labels.now }}</span>
+  </div>
+
+  {% for job in featured %}
+  <article class="job">
+    <div class="dates mono">{{ job.start|date }}<br>— {{ job.end|date }}</div>
+    <div>
+      <h3>{{ job.company }}</h3>
+      <p class="role">{{ job.role }} · {{ job.location }}</p>
+      <ul>{% for b in job.bullets[:web_bullets] %}<li>{{ b }}</li>{% endfor %}</ul>
+    </div>
+    <ul class="stack mono">{% for s in job.stack %}<li>{{ s }}</li>{% endfor %}</ul>
+  </article>
+  {% endfor %}
+
+  {% if earlier %}
+  <details class="earlier">
+    <summary>
+      <span class="mono muted">{{ earlier[-1].start|year }} — {{ earlier[0].end|year }}</span>
+      <span class="names">
+        {% for job in earlier %}<span><strong>{{ job.company }}</strong> · {{ job.role }}</span>{% endfor %}
+      </span>
+      <span class="toggle"><span class="toggle-open">{{ labels.show_details }} →</span><span class="toggle-close">{{ labels.hide_details }} ↑</span></span>
+    </summary>
+    {% for job in earlier %}
+    <article class="job">
+      <div class="dates mono">{{ job.start|date }}<br>— {{ job.end|date }}</div>
+      <div>
+        <h3>{{ job.company }}</h3>
+        <p class="role">{{ job.role }} · {{ job.location }}</p>
+        <ul>{% for b in job.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+      </div>
+      <ul class="stack mono">{% for s in job.stack %}<li>{{ s }}</li>{% endfor %}</ul>
+    </article>
+    {% endfor %}
+  </details>
+  {% endif %}
+</section>

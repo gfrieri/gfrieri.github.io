@@ -1,0 +1,20 @@
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow mono">{{ basics.headline }} · {{ basics.location }} · {{ basics.work_mode }}</p>
+    <h1>{{ basics.name }}</h1>
+    <p class="lede">{{ basics.summary }}</p>
+  </div>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{{ root }}cv/{{ meta.web_default_pdf }}" download>
+      <span>{{ labels.download_cv }}</span><span class="mono">PDF ↓</span>
+    </a>
+    <a class="btn btn-ghost" href="{{ root }}cv/{{ meta.web_default_pdf|replace('.pdf', '.tex') }}" download>
+      <span>{{ labels.latex_source }}</span><span class="mono">.tex ↓</span>
+    </a>
+    <div class="contact">
+      <a href="mailto:{{ basics.email }}">Email</a>
+      <a href="{{ basics.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="{{ basics.github }}" rel="noopener" target="_blank">GitHub</a>
+    </div>
+  </div>
+</section>

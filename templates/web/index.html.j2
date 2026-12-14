@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ basics.name }} — {{ basics.headline }}</title>
+<meta name="description" content="{{ basics.summary }}">
+<link rel="canonical" href="{{ site_url }}{{ path }}">
+<link rel="alternate" hreflang="en" href="{{ site_url }}/">
+<link rel="alternate" hreflang="es" href="{{ site_url }}/es/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{ basics.name }} — {{ basics.headline }}">
+<meta property="og:description" content="{{ basics.summary }}">
+<meta property="og:url" content="{{ site_url }}{{ path }}">
+<link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/site.css">
+</head>
+<body>
+
+{% include 'partials/header.html.j2' %}
+
+<main class="wrap">
+  {% include 'partials/hero.html.j2' %}
+  {% include 'partials/experience.html.j2' %}
+  <div class="trio">
+    {% include 'partials/publication.html.j2' %}
+    {% include 'partials/education.html.j2' %}
+    {% include 'partials/toolkit.html.j2' %}
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© {{ year }} {{ basics.name }}</span>
+    <span>{{ labels.updated }} {{ updated }}</span>
+  </div>
+</footer>
+
+</body>
+</html>

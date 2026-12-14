@@ -1,0 +1,163 @@
+# Single source of truth — English (international)
+# Build flags (not content): language=en, photo=true|false at compile time.
+
+meta:
+  lang: en
+  web_default_pdf: cv-en.pdf          # web downloads the no-photo version
+
+basics:
+  name: Giuliano Frieri
+  headline: Data Engineer
+  location: Barranquilla, Colombia
+  work_mode: Remote
+  summary: >-
+    Data engineer working on migrations, ETL pipelines and ML systems.
+    Currently modernizing legacy data processes at Elsevier with Python,
+    Databricks and Snowflake.
+  email: 
+  phone: "+57 301 506 8573"          # PDF only — never rendered on the web
+  linkedin: https://www.linkedin.com/in/giulianofrieri
+  github: https://github.com/gfrieri
+  photo: assets/photo.png
+
+experience:
+  - company: Elsevier
+    role: Data Engineer
+    location: Remote
+    start: 2025-08
+    end: null                         # null = present
+    highlight: true                   # full detail on web
+    bullets:
+      - End-to-end migrations of client data into the company's custom databases, ensuring schema compatibility and data integrity.
+      - Built ETL pipelines in Databricks and Python to pay down technical debt in legacy software, versioned and maintained in GitHub.
+      - Modernized legacy data processes and fully migrated others to a new stack (Python, Databricks, GitHub).
+      - Built a multi-source transformation project that ingests heterogeneous sources and restructures them into the development working schema.
+      - Contributed to a team-built API that automates data migrations and updates, reducing manual intervention.
+      - Developed PHP-based migration and update workflows in response to a security vulnerability.
+      - Automated data migration workflows in Databricks, integrating Snowflake and AWS data sources.
+      - Implemented data quality controls and validation checks to ensure accuracy and consistency of migrated data.
+    stack: [Python, Databricks, Snowflake, AWS, PHP, GitHub]
+
+  - company: Panorama AI
+    role: Data Science Engineer
+    location: Remote
+    start: 2025-01
+    end: 2026-02
+    highlight: true
+    bullets:
+      - Deployed and scaled cloud-native solutions on Google Cloud Platform (GCP).
+      - Performed data cleaning, transformation and exploratory analysis, and built dashboards for key insights.
+      - Designed and deployed machine learning models leveraging DeepSeek, Gemini and generative AI tools for advanced analytics.
+      - Developed metaheuristic models to extract high-value insights from complex datasets.
+      - Migrated and optimized Flask backends and APIs to FastAPI for model serving in production.
+      - Built and maintained SQL pipelines with DBT, automating data workflows across multiple sources.
+      - Developed interactive dashboards for technical and business stakeholders.
+      - Trained AI-powered chatbots for deep data analysis and actionable business insights.
+    stack: [GCP, FastAPI, DBT, SQL, DeepSeek, Gemini]
+
+  - company: Universidad del Norte
+    role: Data Science Engineer
+    location: Barranquilla, Colombia
+    start: 2024-04
+    end: 2024-10
+    bullets:
+      - Developed custom SDKs and automated pipelines for data processing and model training.
+      - Built and deployed full-stack web applications with React and FastAPI in Dockerized environments.
+      - Integrated data from APIs, files and databases for machine learning and geospatial analysis.
+      - Created interactive dashboards and geospatial visualizations with ESRI, ArcGIS and web tools.
+    stack: [Python, React, FastAPI, Docker, ArcGIS]
+
+  - company: Olímpica S.A.
+    role: Data Science Engineer
+    location: Barranquilla, Colombia
+    start: 2024-01
+    end: 2024-06
+    bullets:
+      - Automated previously manual data processes.
+      - Built ETL processes for data extraction, transformation and storage.
+      - Developed dashboards to support data visualization and decision-making.
+      - Applied Python for machine learning and AI-driven analysis.
+    stack: [Python, SQL, ETL]
+
+  - company: Universidad del Norte
+    role: Software Developer
+    location: Barranquilla, Colombia
+    start: 2023-04
+    end: 2023-10
+    bullets:
+      - Researched and evaluated emerging technologies for the team.
+      - Performed functional software testing and quality control.
+      - Documented development processes and findings.
+    stack: [Testing, QA]
+
+  - company: Overnights Technologies Inc
+    role: Full-Stack Developer
+    location: Barranquilla, Colombia
+    start: 2023-07
+    end: 2023-09
+    bullets:
+      - Wrote code and tests, built prototypes, resolved issues and profiled performance bottlenecks.
+      - Developed automated tests to verify business requirements and enable regression testing.
+      - Coordinated regularly with the Tech Lead, QA and developers on long-term roadmap progress.
+    stack: [JavaScript, Node.js]
+
+publications:
+  - title: Statistical package for computing precision covariance matrices via modified Cholesky decomposition
+    venue: SoftwareX
+    publisher: Elsevier
+    date: 2025-03-21
+    role: Co-author
+    url: https://www.sciencedirect.com/science/article/pii/S2352711025000925
+    summary: >-
+      Co-developed a method for scalable precision matrix estimation in AGCMs
+      using modified Cholesky decomposition, integrated with ERA5 and MPAS
+      datasets for climate data assimilation.
+
+education:
+  - degree: Master's in Computer Engineering and Computer Science
+    short: MSc Computer Engineering
+    school: Universidad del Norte
+    location: Barranquilla, Colombia
+    start: 2024-07
+    end: 2026-06
+    status: Graduated
+    bullets:
+      - "Focus areas: Software Engineering, Data Mining, Data Assimilation, Algorithms, Optimization, Machine Learning."
+      - Research in AI and machine learning applications for data assimilation and scalable data systems.
+
+  - degree: Bachelor's in Computer Engineering and Computer Science
+    short: BSc Computer Engineering
+    school: Universidad del Norte
+    location: Barranquilla, Colombia
+    start: 2019-08
+    end: 2024-05
+    status: Graduated
+    gpa: "3.49"
+    bullets:
+      - "Relevant coursework: Data Science, Big Data, Web Scraping, Back-end and Front-end Development, Machine Learning."
+      - Awarded the Talento Promigas scholarship.
+
+skills:
+  - group: Languages & Frameworks
+    items: [Python, SQL, PHP, Java, JavaScript, Node.js, Flask, FastAPI, React, GraphQL]
+  - group: Data & AI
+    items: [Databricks, Snowflake, DBT, ETL, Pandas, Scikit-learn, TensorFlow, Ollama, DeepSeek, Gemini]
+  - group: Cloud & DevOps
+    items: [Google Cloud (GCP), AWS, Docker, Git, GitHub, CI/CD]
+  - group: Visualization
+    items: [Looker Studio, Qlik Sense, Plotly, ArcGIS]
+  - group: Tools
+    items: [Selenium, Playwright, SAP ABAP]
+
+languages:
+  - { name: Spanish, level: Native }
+  - { name: English, level: C1 }
+  - { name: Italian, level: B2 }
+
+certifications:
+  - { year: 2023, name: Introduction to Data Analytics, issuer: Simplilearn }
+  - { year: 2022, name: Python for Data Science, issuer: Coursera }
+  - { year: 2022, name: Italian Language Course, issuer: Universidad del Norte }
+  - { year: 2019, name: Talento Promigas Scholarship, issuer: Promigas }
+
+interests: [Dessert-making, Exercise, Arts, Biology, Digital narratives]

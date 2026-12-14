@@ -1,0 +1,163 @@
+# Fuente única de verdad — Español (Latam)
+# Flags de compilación (no contenido): language=es, photo=true|false.
+
+meta:
+  lang: es
+  web_default_pdf: cv-es-photo.pdf    # la web descarga la versión con foto
+
+basics:
+  name: Giuliano Frieri
+  headline: Ingeniero de Datos
+  location: Barranquilla, Colombia
+  work_mode: Remoto
+  summary: >-
+    Ingeniero de datos enfocado en migraciones, pipelines ETL y sistemas de ML.
+    Actualmente modernizo procesos de datos legados en Elsevier con Python,
+    Databricks y Snowflake.
+  email: 
+  phone: "+57 301 506 8573"          # solo PDF — nunca en la web
+  linkedin: https://www.linkedin.com/in/giulianofrieri
+  github: https://github.com/gfrieri
+  photo: assets/photo.png
+
+experience:
+  - company: Elsevier
+    role: Data Engineer
+    location: Remoto
+    start: 2025-08
+    end: null
+    highlight: true
+    bullets:
+      - Migraciones end-to-end de datos de clientes a las bases de datos propias de la compañía, garantizando compatibilidad de esquemas e integridad.
+      - Desarrollo de pipelines ETL en Databricks y Python para saldar deuda técnica de software legado, versionados y mantenidos en GitHub.
+      - Modernización de procesos de datos legados y migración completa de otros a un nuevo stack (Python, Databricks, GitHub).
+      - Proyecto de transformación multifuente que ingiere fuentes heterogéneas y las reestructura al esquema de trabajo de desarrollo.
+      - Participación en el desarrollo en equipo de una API que automatiza migraciones y actualizaciones de datos, reduciendo la intervención manual.
+      - Flujos de migración y actualización basados en scripts PHP en respuesta a una vulnerabilidad de seguridad.
+      - Automatización de flujos de migración en Databricks, integrando fuentes de Snowflake y AWS.
+      - Controles de calidad y validación para asegurar la exactitud y consistencia de los datos migrados.
+    stack: [Python, Databricks, Snowflake, AWS, PHP, GitHub]
+
+  - company: Panorama AI
+    role: Data Science Engineer
+    location: Remoto
+    start: 2025-01
+    end: 2026-02
+    highlight: true
+    bullets:
+      - Despliegue y escalamiento de soluciones cloud-native en Google Cloud Platform (GCP).
+      - Limpieza, transformación y análisis exploratorio de datos, con dashboards de indicadores clave.
+      - Diseño y despliegue de modelos de machine learning con DeepSeek, Gemini y herramientas de IA generativa para analítica avanzada.
+      - Desarrollo de modelos metaheurísticos para extraer insights de alto valor de datasets complejos.
+      - Migración y optimización de backends y APIs de Flask a FastAPI para servir modelos en producción.
+      - Construcción y mantenimiento de pipelines SQL con DBT, automatizando flujos entre múltiples fuentes.
+      - Dashboards interactivos para stakeholders técnicos y de negocio.
+      - Entrenamiento de chatbots con IA para análisis profundo de datos e insights de negocio accionables.
+    stack: [GCP, FastAPI, DBT, SQL, DeepSeek, Gemini]
+
+  - company: Universidad del Norte
+    role: Data Science Engineer
+    location: Barranquilla, Colombia
+    start: 2024-04
+    end: 2024-10
+    bullets:
+      - Desarrollo de SDKs personalizados y pipelines automatizados para procesamiento de datos y entrenamiento de modelos.
+      - Construcción y despliegue de aplicaciones web full-stack con React y FastAPI en entornos Docker.
+      - Integración de datos desde APIs, archivos y bases de datos para machine learning y análisis geoespacial.
+      - Dashboards interactivos y visualizaciones geoespaciales con ESRI, ArcGIS y herramientas web.
+    stack: [Python, React, FastAPI, Docker, ArcGIS]
+
+  - company: Olímpica S.A.
+    role: Data Science Engineer
+    location: Barranquilla, Colombia
+    start: 2024-01
+    end: 2024-06
+    bullets:
+      - Automatización de procesos de datos que antes eran manuales.
+      - Procesos ETL de extracción, transformación y almacenamiento de datos.
+      - Dashboards de visualización para apoyar la toma de decisiones.
+      - Aplicación de Python para machine learning y análisis con IA.
+    stack: [Python, SQL, ETL]
+
+  - company: Universidad del Norte
+    role: Desarrollador de Software
+    location: Barranquilla, Colombia
+    start: 2023-04
+    end: 2023-10
+    bullets:
+      - Investigación y evaluación de tecnologías emergentes para el equipo.
+      - Pruebas funcionales de software y control de calidad.
+      - Documentación de procesos de desarrollo y hallazgos.
+    stack: [Testing, QA]
+
+  - company: Overnights Technologies Inc
+    role: Desarrollador Full-Stack
+    location: Barranquilla, Colombia
+    start: 2023-07
+    end: 2023-09
+    bullets:
+      - Desarrollo de código y pruebas, prototipos, resolución de incidencias y análisis de cuellos de botella de rendimiento.
+      - Pruebas automatizadas para verificar requisitos de negocio y permitir pruebas de regresión.
+      - Coordinación constante con el Tech Lead, QA y desarrolladores sobre el avance del roadmap.
+    stack: [JavaScript, Node.js]
+
+publications:
+  - title: Statistical package for computing precision covariance matrices via modified Cholesky decomposition
+    venue: SoftwareX
+    publisher: Elsevier
+    date: 2025-03-21
+    role: Coautor
+    url: https://www.sciencedirect.com/science/article/pii/S2352711025000925
+    summary: >-
+      Codesarrollo de un método escalable para estimar matrices de precisión en
+      AGCMs mediante descomposición de Cholesky modificada, integrado con los
+      datasets ERA5 y MPAS para asimilación de datos climáticos.
+
+education:
+  - degree: Maestría en Ingeniería de Sistemas y Computación
+    short: Maestría en Ingeniería de Sistemas
+    school: Universidad del Norte
+    location: Barranquilla, Colombia
+    start: 2024-07
+    end: 2026-06
+    status: Graduado
+    bullets:
+      - "Áreas de enfoque: Ingeniería de Software, Minería de Datos, Asimilación de Datos, Algoritmos, Optimización, Machine Learning."
+      - Investigación en aplicaciones de IA y machine learning para asimilación de datos y sistemas de datos escalables.
+
+  - degree: Ingeniería de Sistemas y Computación
+    short: Ingeniería de Sistemas
+    school: Universidad del Norte
+    location: Barranquilla, Colombia
+    start: 2019-08
+    end: 2024-05
+    status: Graduado
+    gpa: "3.49"
+    bullets:
+      - "Cursos relevantes: Ciencia de Datos, Big Data, Web Scraping, Desarrollo Back-end y Front-end, Machine Learning."
+      - Beneficiario de la beca Talento Promigas.
+
+skills:
+  - group: Lenguajes y frameworks
+    items: [Python, SQL, PHP, Java, JavaScript, Node.js, Flask, FastAPI, React, GraphQL]
+  - group: Datos e IA
+    items: [Databricks, Snowflake, DBT, ETL, Pandas, Scikit-learn, TensorFlow, Ollama, DeepSeek, Gemini]
+  - group: Cloud y DevOps
+    items: [Google Cloud (GCP), AWS, Docker, Git, GitHub, CI/CD]
+  - group: Visualización
+    items: [Looker Studio, Qlik Sense, Plotly, ArcGIS]
+  - group: Herramientas
+    items: [Selenium, Playwright, SAP ABAP]
+
+languages:
+  - { name: Español, level: Nativo }
+  - { name: Inglés, level: C1 }
+  - { name: Italiano, level: B2 }
+
+certifications:
+  - { year: 2023, name: Introduction to Data Analytics, issuer: Simplilearn }
+  - { year: 2022, name: Python for Data Science, issuer: Coursera }
+  - { year: 2022, name: Curso de Italiano, issuer: Universidad del Norte }
+  - { year: 2019, name: Beca Talento Promigas, issuer: Promigas }
+
+interests: [Repostería, Ejercicio, Artes, Biología, Narrativas digitales]

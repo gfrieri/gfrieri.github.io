@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ root }}{{ '' if lang == 'en' else 'es/' }}">G. Frieri</a>
+    <nav class="site-nav" aria-label="{{ labels.nav }}">
+      <a href="#experience">{{ labels.experience }}</a>
+      <a href="#publication">{{ labels.publication }}</a>
+      <a href="#education">{{ labels.education }}</a>
+      <span class="lang mono">
+        {% if lang == 'en' %}<span aria-current="page">EN</span> / <a href="{{ root }}es/" hreflang="es">ES</a>
+        {% else %}<a href="{{ root }}" hreflang="en">EN</a> / <span aria-current="page">ES</span>{% endif %}
+      </span>
+    </nav>
+  </div>
+</header>

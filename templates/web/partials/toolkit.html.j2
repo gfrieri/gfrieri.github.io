@@ -1,0 +1,5 @@
+<section id="toolkit">
+  <h2>{{ labels.toolkit }}</h2>
+  <p class="toolkit-list">{{ toolkit|join(', ') }}</p>
+  <p class="small">{{ languages|map(attribute='name')|join(' · ') }}{# levels shown in PDF #}</p>
+</section>

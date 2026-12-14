@@ -1,0 +1,7 @@
+<section id="publication">
+  <h2>{{ labels.publication }}</h2>
+  {% for p in publications %}
+  <p class="pub-title">{{ p.title }}</p>
+  <p class="small"><em>{{ p.venue }}</em> ({{ p.publisher }}), {{ p.date|year }} · {{ p.role }} · <a href="{{ p.url }}" rel="noopener" target="_blank">{{ labels.article }} ↗</a></p>
+  {% endfor %}
+</section>
