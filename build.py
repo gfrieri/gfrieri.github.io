@@ -150,8 +150,8 @@ def build_web() -> None:
             root="./" if lang == "en" else "../",
             path="/" if lang == "en" else f"/{lang}/",
             site_url=SITE_URL,
-            toolkit=data["meta"]["web_toolkit"],
-            web_bullets=data["meta"]["web_bullets"],
+            toolkit=data["meta"].get("web_toolkit") or [i for s in data["skills"] for i in s["items"][:3]],
+            web_bullets=data["meta"].get("web_bullets", 3),
             year=today.year,
             updated=f"{MONTHS[lang][today.month - 1]} {today.year}",
         )

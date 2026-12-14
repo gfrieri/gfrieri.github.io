@@ -2,6 +2,8 @@
 # Build flags (not content): language=en, photo=true|false at compile time.
 
 meta:
+  web_toolkit: [Python, SQL, Databricks, Snowflake, DBT, GCP, AWS, Docker, FastAPI, Scikit-learn, TensorFlow]
+  web_bullets: 3                     # bullets per featured job on the web (PDF shows all)
   lang: en
   web_default_pdf: cv-en.pdf          # web downloads the no-photo version
 
@@ -158,6 +160,5 @@ certifications:
   - { year: 2023, name: Introduction to Data Analytics, issuer: Simplilearn }
   - { year: 2022, name: Python for Data Science, issuer: Coursera }
   - { year: 2022, name: Italian Language Course, issuer: Universidad del Norte }
-  - { year: 2019, name: Talento Promigas Scholarship, issuer: Promigas }
 
 interests: [Dessert-making, Exercise, Arts, Biology, Digital narratives]
